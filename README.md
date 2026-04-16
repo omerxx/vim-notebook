@@ -69,7 +69,7 @@ If you want to vim-search it just use `/` and search
 ---
 
 #### Find case insensitive results
-`set ignorecase` if you want vim to
+`set ignorecase` if you want vim to ignore case in your search patterns.
 
 ---
 
